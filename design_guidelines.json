@@ -1,0 +1,140 @@
+{
+  "theme": "dark",
+  "archetype": "4 (Swiss & High-Contrast) - Dark Indigo Variant",
+  "typography": {
+    "fonts": {
+      "headings": "Outfit",
+      "body": "IBM Plex Sans"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl tracking-tight font-black",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-slate-400"
+    },
+    "guidelines": "Do not use generic sans for headings. Maintain tight letter spacing for headings. Left-align dense content. Use fluid scaling."
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#4F46E5",
+      "hover": "#4338CA",
+      "light": "#6366F1",
+      "dark": "#3730A3"
+    },
+    "background": {
+      "DEFAULT": "#0B0F19",
+      "sidebar": "#0F172A",
+      "card": "#1E293B",
+      "card_hover": "#334155",
+      "header": "rgba(11, 15, 25, 0.85)"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#64748B",
+      "inverse": "#0B0F19"
+    },
+    "status": {
+      "success": "#10B981",
+      "success_bg": "rgba(16, 185, 129, 0.1)",
+      "warning": "#F59E0B",
+      "warning_bg": "rgba(245, 158, 11, 0.1)",
+      "danger": "#EF4444",
+      "danger_bg": "rgba(239, 68, 68, 0.1)"
+    },
+    "border": {
+      "DEFAULT": "#1E293B",
+      "light": "#334155",
+      "focus": "#4F46E5"
+    }
+  },
+  "layout_spacing": {
+    "container": "mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8",
+    "grid": {
+      "strategy": "Control Room Grid",
+      "columns": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+      "gap": "gap-6",
+      "span_logic": "Summary cards: col-span-1. Main charts: col-span-2 or col-span-3. Feeds/Leaderboards: col-span-1 row-span-2."
+    },
+    "spacing_scale": "Use generative padding: p-6 or p-8 inside cards to avoid text collision.",
+    "borderRadius": "max 8px (rounded-lg) to keep a crisp, technical feel. Avoid heavy pill shapes in dashboard."
+  },
+  "components": {
+    "cards": {
+      "style": "Neumorphic/Technical mix. Flat background, 1px subtle border (#334155), no heavy default shadow.",
+      "hover": "Slight lift (-translate-y-1), subtle shadow (shadow-lg shadow-indigo-500/10), border color brightens."
+    },
+    "buttons": {
+      "primary": "bg-indigo-600 hover:bg-indigo-700 text-white rounded-md px-6 py-2 transition-transform active:scale-95",
+      "secondary": "bg-transparent border border-slate-700 hover:border-slate-500 text-white rounded-md px-6 py-2 transition-colors",
+      "danger": "bg-red-500/10 text-red-500 hover:bg-red-500 hover:text-white border border-red-500/20 rounded-md"
+    },
+    "sidebar": {
+      "background": "bg-slate-900",
+      "border": "border-r border-slate-800",
+      "active_link": "bg-indigo-600/10 text-indigo-400 border-r-2 border-indigo-600"
+    },
+    "header": {
+      "style": "Crystal Glass variant (backdrop-blur-xl) or Solid background with bottom border. Must be z-50."
+    },
+    "charts": {
+      "library": "recharts",
+      "style": "Transparent backgrounds, tooltip with glassmorphism, use primary and accent colors for data lines. Hide axis grid lines for a cleaner look."
+    },
+    "tables": {
+      "style": "Shadcn based. Border-b on rows. Hover bg-slate-800/50. Left aligned columns. Dense spacing."
+    }
+  },
+  "animations": {
+    "hover": "transition-all duration-200 ease-in-out",
+    "entrance": "staggered fade-up for lists and grids",
+    "modals": "backdrop-blur-sm with scale-in animation"
+  },
+  "accessibility": {
+    "test_ids": "All interactive elements MUST have data-testid attributes (e.g., data-testid='login-submit-btn')",
+    "contrast": "Ensure minimum 4.5:1 ratio for standard text against background. Tint neutral greys with blue (Slate).",
+    "focus": "focus:ring-2 focus:ring-indigo-500 focus:outline-none focus:ring-offset-2 focus:ring-offset-slate-900"
+  },
+  "media": {
+    "guidelines": "Use abstract geometry for auth backgrounds. Professional avatars for leaderboard.",
+    "image_urls": {
+      "auth_background": {
+        "url": "https://images.unsplash.com/photo-1687463221023-02f259da7d77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYWJzdHJhY3QlMjBnZW9tZXRyaWMlMjBiYWNrZ3JvdW5kJTIwYmx1ZXxlbnwwfHx8fDE3NzY0MDE3MTh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Dark blue abstract geometric wavy shapes - perfect for login/register page background.",
+        "category": "auth_bg"
+      },
+      "qr_code_placeholder": {
+        "url": "https://images.unsplash.com/photo-1685575112968-7dd67bc447b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxxciUyMGNvZGUlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc3NjQwMTcxOHww&ixlib=rb-4.1.0&q=85",
+        "description": "Person holding phone/tech. Use as a placeholder/visual next to WhatsApp QR code scanner if needed.",
+        "category": "whatsapp_connect"
+      },
+      "avatars": [
+        {
+          "url": "https://images.unsplash.com/photo-1655249493799-9cee4fe983bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NjQwMTcwOHww&ixlib=rb-4.1.0&q=85",
+          "description": "Professional avatar 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1762522926157-bcc04bf0b10a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NjQwMTcwOHww&ixlib=rb-4.1.0&q=85",
+          "description": "Professional avatar 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1576558656222-ba66febe3dec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NjQwMTcwOHww&ixlib=rb-4.1.0&q=85",
+          "description": "Professional avatar 3"
+        }
+      ]
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly use the defined fonts: Outfit for headings, IBM Plex Sans for body.",
+    "Implement the 'Control Room Grid' for dashboard pages. Fill all grid cells efficiently, ensuring heights stretch (h-full).",
+    "Build a robust sidebar in Dark Slate-900 containing links: Dashboard, WhatsApp Connect, Members, Messages, Subscriptions, Moderation, Analytics, Leaderboard, Summaries, Audit Log, Settings.",
+    "Use standard Shadcn components but customize borders (max 8px radius) and colors to match the guidelines.",
+    "Ensure every interactive element has a data-testid attribute formatted as kebab-case role-based (e.g., data-testid='connect-whatsapp-btn').",
+    "Recharts should be styled without grid lines where possible, using the indigo primary color for main series and accent colors for positive/negative trends.",
+    "For the Moderation section, emphasize warning states with the Amber and Red status colors.",
+    "The login/register pages must use the auth_background image with a left-aligned or center-aligned frosted glass form overlay."
+  ]
+}
